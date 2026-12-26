@@ -47,13 +47,13 @@ The Power BI dashboard presents **[primary KPIs]** and lets users explore result
 ## Project Files
 
 ```text
-├── data/                  # Raw and cleaned datasets
-├── notebooks/             # Python EDA and data cleaning
-├── sql/                   # SQL analysis queries
-├── dashboard/             # Power BI file and dashboard preview
-├── report/                # Analytical report
-├── presentation/          # Gamma presentation export
-└── README.md
+├── notebooks/        # Python EDA and data cleaning
+├── presentation/     # Gamma presentation export  
+├── sql/              # SQL analysis queries
+├── dashboard/        # Power BI file and dashboard preview
+├── report/           # Analytical report
+├── README.md/          
+└── raw data/         # Raw and # cleaned datasets
 ```
 
 ## How to Run
